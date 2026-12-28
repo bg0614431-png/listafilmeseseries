@@ -11,7 +11,7 @@ https://abre.ai/canaldoarmp4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0AVLnGG.png" group-title="QUER UM TEST CHAMA" tvg-chno="3",Whats 75991634025
 https://abre.ai/canaldocliente7mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/C09Ybxn.png" group-title="ATUALIZADO" tvg-chno="4",21/11/26
+#EXTINF:-1 tvg-logo="https://i.imgur.com/C09Ybxn.png" group-title="ATUALIZADO" tvg-chno="4",25/12/26
 https://abre.ai/canaldoclientev9mp4
 
 ############################################################################ Canais | ABERTO
@@ -95,13 +95,12 @@ https://gvtelecom.satlabscloud.com.br/RBS_HD/index.m3u8?token=RGnYBgq1dxRk5Eur69
 https://net11.sattvgo.com.br/GLOBO_ES/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 
-############################################################################ Canais | REALITY
+############################################################################ Reality BBB 27
 
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CAO4zsx.png" group-title="Canais | REALITY",A Fazenda 1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OeB3Ply.png" group-title="Reality | BBB",BBB Cam 1
 https://manotv.s.gy/AF1/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CAO4zsx.png" group-title="Canais | REALITY",A Fazenda 2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OeB3Ply.png" group-title="Reality | BBB",BBB Cam 2
 https://manotv.s.gy/AF2/index.m3u8
 
 
@@ -1947,7 +1946,7 @@ https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8?ManoTV
 https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/FTXUY6K.png " group-title="Canais | ABERTO",TV LITORAL RN
-https://streaming.maiscanais.com/tvlitoral/index.m3u8
+http://45.231.132.54:8888/tvlitoral/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/52LSunV.png" group-title="Canais | ABERTO",Soul Cine Clube
 https://video01.soultv.com.br/soulcine/soulcine/playlist.m3u8?ManoTV
@@ -6704,3 +6703,5 @@ http://fhd4.oneplayer.site/343rt342wtg34wetg34retg4rgh5kh4/FHD4/tt0090305.mp4
 
 #EXTINF:-1  tvg-logo="https://imgur.com/L89LBAz.png" group-title="FILMES",As Vantagens de Ser Invisível
 http://fhd1.oneplayer.site/ertg43r5g34ty34yt543t43wer234t34y3s7/FHD3/tt1659337.mp4
+
+
